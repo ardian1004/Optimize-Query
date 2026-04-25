@@ -239,4 +239,4 @@ I can help optimize performance and scalability.
 ## 🔗 Contact
 
 * GitHub: [https://github.com/ardian1004](https://github.com/ardian1004)
-* (Add your Upwork / LinkedIn)
+* https://www.linkedin.com/in/ardian-haryanto-b5448a137/
